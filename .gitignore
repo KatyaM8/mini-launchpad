@@ -1,0 +1,9 @@
+target/
+.anchor/
+test-ledger/
+node_modules/
+dist/
+.env
+*.log
+*-keypair.json
+

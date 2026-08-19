@@ -1,0 +1,23 @@
+[toolchain]
+anchor_version = "0.32.1"
+solana_version = "2.3.0"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+launchpad_oracle = "Fg6PaFpoGXkYsidMpWxqSWYh4q6dYdAT94noeqKY6AY"
+launchpad_minter = "So11111111111111111111111111111111111111112"
+
+[programs.devnet]
+launchpad_oracle = "Fg6PaFpoGXkYsidMpWxqSWYh4q6dYdAT94noeqKY6AY"
+launchpad_minter = "So11111111111111111111111111111111111111112"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo test --manifest-path tests/Cargo.toml -- --nocapture"
+
