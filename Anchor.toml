@@ -7,12 +7,12 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-launchpad_oracle = "Fg6PaFpoGXkYsidMpWxqSWYh4q6dYdAT94noeqKY6AY"
-launchpad_minter = "So11111111111111111111111111111111111111112"
+launchpad_oracle = "DCTTTsz7sXgmVBYBU5N7658WHTsQfayWBduqqNJLmE1o"
+launchpad_minter = "7gpL4JnvD7LHsSnQ7C3dHp2dF76Eidsxns5dQ4KVaRSs"
 
 [programs.devnet]
-launchpad_oracle = "Fg6PaFpoGXkYsidMpWxqSWYh4q6dYdAT94noeqKY6AY"
-launchpad_minter = "So11111111111111111111111111111111111111112"
+launchpad_oracle = "DCTTTsz7sXgmVBYBU5N7658WHTsQfayWBduqqNJLmE1o"
+launchpad_minter = "7gpL4JnvD7LHsSnQ7C3dHp2dF76Eidsxns5dQ4KVaRSs"
 
 [provider]
 cluster = "Localnet"
@@ -20,4 +20,3 @@ wallet = "~/.config/solana/id.json"
 
 [scripts]
 test = "cargo test --manifest-path tests/Cargo.toml -- --nocapture"
-

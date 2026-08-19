@@ -4,7 +4,7 @@ use anchor_spl::associated_token::AssociatedToken;
 use anchor_spl::token::{self, Mint, MintTo, Token, TokenAccount};
 use launchpad_oracle::OracleState;
 
-declare_id!("So11111111111111111111111111111111111111112");
+declare_id!("7gpL4JnvD7LHsSnQ7C3dHp2dF76Eidsxns5dQ4KVaRSs");
 
 pub const CONFIG_SEED: &[u8] = b"config";
 pub const MINT_AUTHORITY_SEED: &[u8] = b"mint-authority";

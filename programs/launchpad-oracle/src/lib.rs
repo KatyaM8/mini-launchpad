@@ -1,6 +1,6 @@
 use anchor_lang::prelude::*;
 
-declare_id!("Fg6PaFpoGXkYsidMpWxqSWYh4q6dYdAT94noeqKY6AY");
+declare_id!("DCTTTsz7sXgmVBYBU5N7658WHTsQfayWBduqqNJLmE1o");
 
 pub const ORACLE_SEED: &[u8] = b"oracle";
 
