@@ -1,3 +1,5 @@
+#![cfg(test)]
+
 use anchor_lang::{AccountDeserialize, InstructionData, ToAccountMetas};
 use anchor_spl::{associated_token, token};
 use litesvm::LiteSVM;
@@ -92,7 +94,7 @@ fn oracle_rejects_another_authority() {
 
 #[test]
 fn minter_creates_token_and_rejects_stale_price() {
-    let mut svm = LiteSVM::new().with_spl_programs();
+    let mut svm = LiteSVM::new();
     svm.add_program_from_file(launchpad_oracle::ID, program_file("launchpad_oracle"))
         .unwrap();
     svm.add_program_from_file(launchpad_minter::ID, program_file("launchpad_minter"))
