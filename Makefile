@@ -17,7 +17,7 @@ deploy:
 init:
 	npx tsx scripts/init.ts
 
-test:
+test: build
 	cargo test --manifest-path tests/Cargo.toml -- --nocapture
 
 backend:
@@ -25,4 +25,3 @@ backend:
 
 frontend:
 	npm run dev --prefix frontend
-
