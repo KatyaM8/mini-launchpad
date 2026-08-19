@@ -8,12 +8,22 @@ validator:
 
 build:
     anchor build
+    npx tsx scripts/copy-idls.ts
 
 deploy:
     anchor deploy
 
 init:
     npx tsx scripts/init.ts
+
+deploy-devnet:
+    anchor deploy --provider.cluster devnet
+
+init-devnet:
+    RPC_URL=https://api.devnet.solana.com npx tsx scripts/init.ts
+
+create-devnet-tokens:
+    RPC_URL=https://api.devnet.solana.com npx tsx scripts/create-tokens.ts 3
 
 test:
     anchor build

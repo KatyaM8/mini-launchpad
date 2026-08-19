@@ -1,7 +1,13 @@
 {
   "name": "mini-launchpad",
   "private": true,
+  "type": "module",
   "packageManager": "yarn@1.22.22",
+  "scripts": {
+    "sync-idls": "tsx scripts/copy-idls.ts",
+    "init": "tsx scripts/init.ts",
+    "create-tokens": "tsx scripts/create-tokens.ts"
+  },
   "dependencies": {
     "@coral-xyz/anchor": "0.32.1",
     "@solana/spl-token": "0.4.14",
@@ -13,4 +19,3 @@
     "typescript": "5.9.2"
   }
 }
-
